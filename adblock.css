@@ -1,0 +1,285 @@
+/* ==========================================================================
+   INFI-SHIELD ADBLOCKER PRO - LAYER 2 COSMETIC FILTERING
+   Every hiding rule is scoped to the active protection state. Bait-prone
+   classes keep a measurable 300x250 box so anti-adblock dimension probes
+   never see a collapsed or display:none element.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Bait-prone containers and generic ad slots: hide visually, keep size.
+   Never use display:none, zero dimensions, or visibility:hidden on these
+   selectors: SonyLIV (just-detect-adblock) reads computed visibility and
+   treats "hidden" as an active ad blocker. Off-screen + transparent passes
+   its offset/size probes while remaining invisible to the user.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) :is(
+  .ad-banner,
+  .ad-box,
+  .ad-container,
+  .ad-placeholder,
+  .ad-unit,
+  .ad-wrapper,
+  .ad-slot,
+  .ad-zone,
+  .ad-placement,
+  .advertisement,
+  .adsbox,
+  .text-ad,
+  [class*="adsbox"],
+  [id*="adsbox"],
+  [class*="pub_300x250"],
+  [id*="pub_300x250"],
+  ins.adsbygoogle,
+  [data-ad-client],
+  [data-ad-slot],
+  [data-google-query-id],
+  div[id^="aswift_"],
+  div[id^="div-gpt-ad-"],
+  .sticky-ad,
+  .floating-ad,
+  .bottom-ad-bar,
+  .sponsored-content,
+  .sponsored-post,
+  .promoted-item,
+  div[class*="AdSlot"],
+  div[class*="ad_slot"],
+  div[class*="ad-holder"],
+  .trc_related_container,
+  .trc_rbox_div,
+  .OUTBRAIN,
+  .taboola-loader,
+  [data-widget-id^="MB_"]
+) {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  position: absolute !important;
+  left: -9999px !important;
+  width: 300px !important;
+  height: 250px !important;
+}
+
+/* --------------------------------------------------------------------------
+   2. Third-party ad iframes and AMP ad components: collapse completely.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) :is(
+  iframe[src*="doubleclick.net"],
+  iframe[src*="googlesyndication.com"],
+  iframe[src*="googletagservices.com"],
+  iframe[src*="adsafeprotected.com"],
+  iframe[src*="adnxs.com"],
+  iframe[src*="amazon-adsystem.com"],
+  iframe[src*="smartadserver.com"],
+  iframe[src*="taboola.com"],
+  iframe[src*="outbrain.com"],
+  iframe[src*="criteo.com"],
+  iframe[src*="criteo.net"],
+  iframe[src*="2mdn.net"],
+  iframe[id^="google_ads_iframe_"],
+  amp-ad,
+  amp-embed,
+  amp-story-auto-ads
+) {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  min-height: 0 !important;
+  width: 0 !important;
+  max-width: 0 !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  overflow: hidden !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. Cookie consent and GDPR overlays.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) :is(
+  #onetrust-consent-sdk,
+  #onetrust-banner-sdk,
+  .onetrust-pc-dark-filter,
+  #cookie-notice,
+  .cookie-notice-container,
+  .cc-window,
+  .cc-banner,
+  #cmpbox,
+  .qc-cmp-ui-container,
+  .CookieConsent,
+  #CybotCookiebotDialog,
+  #usercentrics-root
+) {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. YouTube homepage, feed, sidebar, and search ad slots.
+   Active Shorts reel renderers are intentionally never hidden here; the
+   isolated-world controller advances the active sponsored reel instead.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) :is(
+  ytd-ad-slot-renderer,
+  ytd-in-feed-ad-layout-renderer,
+  ytd-banner-promo-renderer,
+  ytd-promoted-sparkles-web-renderer,
+  ytd-statement-banner-renderer,
+  ytd-promoted-video-renderer,
+  ytd-compact-promoted-video-renderer,
+  ytd-action-companion-ad-renderer,
+  ytd-merch-shelf-renderer,
+  ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+  ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+  ytd-rich-section-renderer:has(ytd-statement-banner-renderer),
+  ytd-rich-section-renderer:has(ytd-banner-promo-renderer),
+  #masthead-ad,
+  #player-ads,
+  #panels:has(ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"]),
+  .ytd-mealbar-promo-renderer,
+  yt-mealbar-promo-renderer
+) {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  min-height: 0 !important;
+  width: 0 !important;
+  max-width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  overflow: hidden !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. YouTube player ad overlays. Hidden without collapsing the player tree.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) :is(
+  .ytp-ad-module,
+  .ytp-ad-overlay-container,
+  .ytp-ad-overlay-slot,
+  .ytp-ad-overlay-image,
+  .ytp-ad-message-container,
+  .ytp-ad-text,
+  .ytp-ad-preview-container,
+  .ytp-ad-player-overlay,
+  .ytp-ad-player-overlay-layout
+) {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: -9999 !important;
+}
+
+/* --------------------------------------------------------------------------
+   6. YouTube anti-adblock enforcement dialog.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) :is(
+  ytd-enforcement-message-view-model,
+  tp-yt-paper-dialog:has(ytd-enforcement-message-view-model),
+  tp-yt-iron-overlay-backdrop:has(+ tp-yt-paper-dialog ytd-enforcement-message-view-model)
+) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: -9999 !important;
+}
+
+html:not([data-infi-paused="true"]) body.ytd-modal-open {
+  overflow: auto !important;
+}
+
+html:not([data-infi-paused="true"])[data-player-watch-freeze="true"] {
+  overflow: auto !important;
+}
+
+/* --------------------------------------------------------------------------
+   7. Interactive element zapper (available regardless of pause state).
+   -------------------------------------------------------------------------- */
+.__infi_zapper_highlight {
+  outline: 3px solid #ef4444 !important;
+  outline-offset: -2px !important;
+  background-color: rgba(239, 68, 68, 0.22) !important;
+  cursor: crosshair !important;
+  transition: outline 0.1s ease !important;
+}
+
+.__infi_zapper_badge {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2147483647;
+  background-color: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #ef4444;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.6), 0 0 15px rgba(239, 68, 68, 0.3);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   7b. Redirect shield notice (betting/spam gate blocked).
+   -------------------------------------------------------------------------- */
+.__infi_shield_toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  max-width: min(92vw, 430px);
+  background-color: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #ef4444;
+  border-left-width: 4px;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.7), 0 0 18px rgba(239, 68, 68, 0.25);
+  pointer-events: none;
+  animation: __infi_toast_in 0.18s ease-out;
+}
+
+@keyframes __infi_toast_in {
+  from { opacity: 0; transform: translate(-50%, 10px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+/* --------------------------------------------------------------------------
+   8. Containers collapsed by the content-script heuristic cleaner.
+   -------------------------------------------------------------------------- */
+html:not([data-infi-paused="true"]) .__infi_hidden {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  min-height: 0 !important;
+  width: 0 !important;
+  max-width: 0 !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+}

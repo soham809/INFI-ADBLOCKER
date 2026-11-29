@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infi-Shield AdBlocker Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="logo-box">
+          <img src="icons/icon-48.png" alt="Infi-Shield Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-text">
+          <span class="title">Infi-Shield</span>
+          <span class="badge-version">PRO v1.1</span>
+        </div>
+      </div>
+      <div id="statusPill" class="status-pill status-active">
+        <span class="pulse-dot"></span>
+        <span id="statusText">Active</span>
+      </div>
+    </header>
+
+    <!-- Master Switch Hero Card -->
+    <div class="card master-card">
+      <div class="master-info">
+        <h3 class="master-title">Shield Protection</h3>
+        <p class="master-desc" id="masterDesc">Zero-Blink &bull; Bait Defusers &bull; Clean URLs</p>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="masterToggle" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Active Site Whitelist Card -->
+    <div class="card site-card">
+      <div class="site-header">
+        <span class="site-label">Current Website</span>
+        <span id="currentDomain" class="site-domain">Loading...</span>
+      </div>
+      <button id="whitelistBtn" class="btn-whitelist" disabled>
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+        </svg>
+        <span id="whitelistBtnText">Pause on this site</span>
+      </button>
+    </div>
+
+    <!-- Interactive Tools Card (Element Zapper & Reset) -->
+    <div class="card tools-card">
+      <button id="zapElementBtn" class="btn-tool" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+        </svg>
+        <span>Zap Element</span>
+      </button>
+      <button id="resetZapsBtn" class="btn-tool btn-tool-secondary" style="display: none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1 4 1 10 7 10"/>
+          <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+        </svg>
+        <span id="resetZapsText">Reset Zaps (0)</span>
+      </button>
+    </div>
+
+    <!-- Live Telemetry Section (4 Metrics) -->
+    <div class="telemetry-grid">
+      <!-- Network Ads -->
+      <div class="telemetry-card">
+        <div class="telemetry-header">
+          <div class="icon-circle icon-network">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+              <line x1="6" y1="6" x2="6.01" y2="6"/>
+              <line x1="6" y1="18" x2="6.01" y2="18"/>
+            </svg>
+          </div>
+          <span class="telemetry-label">Network Ads</span>
+        </div>
+        <div class="telemetry-value" id="countNetwork">0</div>
+      </div>
+
+      <!-- YouTube Skipped -->
+      <div class="telemetry-card">
+        <div class="telemetry-header">
+          <div class="icon-circle icon-youtube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+              <line x1="19" y1="5" x2="19" y2="19"/>
+            </svg>
+          </div>
+          <span class="telemetry-label">YT Skipped</span>
+        </div>
+        <div class="telemetry-value" id="countYoutube">0</div>
+      </div>
+
+      <!-- Bandwidth Saved -->
+      <div class="telemetry-card">
+        <div class="telemetry-header">
+          <div class="icon-circle icon-bandwidth">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </div>
+          <span class="telemetry-label">Data Saved</span>
+        </div>
+        <div class="telemetry-value" id="countBandwidth">0 MB</div>
+      </div>
+
+      <!-- Time Saved -->
+      <div class="telemetry-card">
+        <div class="telemetry-header">
+          <div class="icon-circle icon-time">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <span class="telemetry-label">Time Saved</span>
+        </div>
+        <div class="telemetry-value" id="countTime">0m</div>
+      </div>
+    </div>
+
+    <!-- Grand Total Banner -->
+    <div class="total-banner">
+      <span class="total-label">Total Threats Neutralized</span>
+      <span class="total-count" id="countTotal">0</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>Zero-Blink &bull; Tracking Stripped &bull; MV3 Pro</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

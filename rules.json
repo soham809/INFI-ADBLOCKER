@@ -1,0 +1,781 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "doubleclick.net",
+        "googlesyndication.com",
+        "googleadservices.com",
+        "googletagservices.com",
+        "googleadapis.com",
+        "2mdn.net",
+        "adsafeprotected.com",
+        "moatads.com",
+        "serving-sys.com",
+        "innovid.com",
+        "flashtalking.com",
+        "adsrvr.org",
+        "adsymptotic.com",
+        "adnxs.com",
+        "amazon-adsystem.com",
+        "criteo.com",
+        "criteo.net",
+        "rubiconproject.com",
+        "pubmatic.com",
+        "openx.net",
+        "casalemedia.com",
+        "adroll.com",
+        "bidswitch.net",
+        "smartadserver.com",
+        "adform.net",
+        "sizmek.com",
+        "pointroll.com",
+        "mediamath.com",
+        "thetradedesk.com",
+        "simpli.fi",
+        "turn.com",
+        "tapad.com",
+        "exelator.com",
+        "demdex.net",
+        "omtrdc.net",
+        "everesttech.net",
+        "krxd.net",
+        "rlcdn.com",
+        "agkn.com",
+        "mathtag.com"
+      ],
+      "excludedInitiatorDomains": [
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtube-nocookie.com",
+        "www.youtube-nocookie.com"
+      ],
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "bluekai.com",
+        "crwdcntrl.net",
+        "ml314.com",
+        "quantserve.com",
+        "scorecardresearch.com",
+        "33across.com",
+        "gumgum.com",
+        "indexww.com",
+        "sovrn.com",
+        "sonobi.com",
+        "yieldmo.com",
+        "rhythmone.com",
+        "contextweb.com",
+        "advertising.com",
+        "adtechus.com",
+        "atwola.com",
+        "yieldmanager.com",
+        "zedo.com",
+        "media.net",
+        "mediavine.com",
+        "willclark.net",
+        "sharethrough.com",
+        "3lift.com",
+        "triplelift.com",
+        "onetag-sys.com",
+        "kargo.com",
+        "adkernel.com",
+        "yieldlab.com",
+        "a-ads.com",
+        "jwpltx.com",
+        "spotxchange.com",
+        "spotx.tv",
+        "tremorhub.com",
+        "tremorvideo.com",
+        "springserve.com",
+        "freewheel.tv",
+        "stickyadstv.com",
+        "adap.tv",
+        "undertone.com",
+        "conversantmedia.com"
+      ],
+      "excludedInitiatorDomains": [
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtube-nocookie.com",
+        "www.youtube-nocookie.com"
+      ],
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "dotomi.com",
+        "emxdgt.com",
+        "nativo.com",
+        "playwire.com",
+        "vi.ai",
+        "unruly.co",
+        "dianomi.com",
+        "plista.com",
+        "ligatus.com",
+        "content.ad",
+        "adblade.com",
+        "bidtellect.com",
+        "mgid.com",
+        "teads.tv",
+        "vidoomy.com",
+        "connatix.com",
+        "primis.tech",
+        "taboola.com",
+        "outbrain.com",
+        "outbrainimg.com",
+        "revcontent.com",
+        "zergnet.com",
+        "sharethis.com",
+        "addthis.com",
+        "popads.net",
+        "popcash.net",
+        "propellerads.com",
+        "onclickads.net",
+        "clickadu.com",
+        "adcash.com",
+        "hilltopads.net",
+        "hilltopads.com",
+        "exoclick.com",
+        "exosrv.com",
+        "juicyads.com",
+        "adsterra.com",
+        "adsterranet.com",
+        "trafficjunky.net",
+        "tsyndicate.com",
+        "tsyndicate.net"
+      ],
+      "excludedInitiatorDomains": [
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtube-nocookie.com",
+        "www.youtube-nocookie.com"
+      ],
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "cpmstar.com",
+        "da-ads.com",
+        "revenuehits.com",
+        "adcolony.com",
+        "vungle.com",
+        "chartboost.com",
+        "applovin.com",
+        "unityads.unity3d.com",
+        "ironsrc.com",
+        "supersonicads.com",
+        "startappservice.com",
+        "tapjoy.com",
+        "mopub.com",
+        "inmobi.com",
+        "liftoff.io",
+        "moloco.com",
+        "digitalturbine.com",
+        "fyber.com",
+        "smaato.net",
+        "verve.com",
+        "pubnative.net",
+        "kochava.com",
+        "branch.io",
+        "adjust.com",
+        "appsflyer.com",
+        "smartclip.net",
+        "adocean.pl",
+        "adscale.de",
+        "innity.com",
+        "unlockd.com",
+        "quantcast.com",
+        "comscore.com",
+        "adservice.google.com"
+      ],
+      "excludedInitiatorDomains": [
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtube-nocookie.com",
+        "www.youtube-nocookie.com"
+      ],
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "||imasdk.googleapis.com/js/sdkloader/ima3.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "||imasdk.googleapis.com/js/sdkloader/ima3_debug.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "||securepubads.g.doubleclick.net/tag/js/gpt.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "||www.googletagservices.com/tag/js/gpt.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 106,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "||pagead2.googlesyndication.com/pagead/show_ads.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "/ads.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "/prebid.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "priority": 10,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/defusers/ad-defuser.js"
+      }
+    },
+    "condition": {
+      "urlFilter": "/adframe.js*",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 200,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "removeParams": [
+              "fbclid",
+              "gclid",
+              "dclid",
+              "utm_source",
+              "utm_medium",
+              "utm_campaign",
+              "utm_term",
+              "utm_content",
+              "msclkid",
+              "mc_eid",
+              "zanpid",
+              "_hsenc",
+              "_hsmi",
+              "igshid"
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "regexFilter": "[?&](?:fbclid|gclid|dclid|utm_source|utm_medium|utm_campaign|utm_term|utm_content|msclkid|mc_eid|zanpid|_hsenc|_hsmi|igshid)=",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 301,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "1xbet.com",
+        "1xbett.com",
+        "1xbet.in",
+        "1win.com",
+        "1win.in",
+        "22bet.com",
+        "22bet.in",
+        "10cric.com",
+        "bet365.com",
+        "bet365.in",
+        "betway.com",
+        "betway.in",
+        "dafabet.com",
+        "dafabet.in",
+        "parimatch.com",
+        "parimatch.in",
+        "betwinner.com",
+        "melbet.com",
+        "megapari.com",
+        "mostbet.com",
+        "mostbet.in",
+        "bethard.com",
+        "betano.com",
+        "betfair.com",
+        "bwin.com",
+        "unibet.com",
+        "williamhill.com",
+        "paddypower.com",
+        "betvictor.com",
+        "betfred.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 302,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "pokerstars.com",
+        "partypoker.com",
+        "888casino.com",
+        "888poker.com",
+        "casino.com",
+        "casumo.com",
+        "leovegas.com",
+        "royalpanda.com",
+        "jackpotcity.com",
+        "spinpalace.com",
+        "lotus365.com",
+        "betbhai9.com",
+        "betbhai9.club",
+        "tiger365.com",
+        "yolo247.com",
+        "radhe.exchange",
+        "radheexch.com",
+        "skyexchange.com",
+        "skyexchange.net",
+        "skyexchange7.com",
+        "11exch.com",
+        "1exch.com",
+        "diamond-exch.com",
+        "silverexch.com",
+        "laser247.com",
+        "sattamatka.com",
+        "sattaking.com",
+        "sattamatkadpboss.com",
+        "sattamatkaguru.in",
+        "satta-king.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 303,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "sattabazar.com",
+        "dpboss.net",
+        "dpboss.in",
+        "matkaguru.in",
+        "matka.com",
+        "kalyanmatka.in",
+        "indianmatka.com",
+        "mumbai-matka.com",
+        "matkaboss.com",
+        "matkajodi.com",
+        "rummycircle.com",
+        "rummyculture.com",
+        "rummy.com",
+        "adda52.com",
+        "jeetbuzz.com",
+        "jilibet.com",
+        "bajibet.com",
+        "baji.live",
+        "pin-up.com",
+        "pin-up.in",
+        "pinup.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 304,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "linkvertise.com",
+        "linkvertise.net",
+        "adf.ly",
+        "sh.st",
+        "ouo.io",
+        "ouo.press",
+        "exe.io",
+        "exey.io",
+        "fc.lc",
+        "gplinks.co",
+        "gplinks.in",
+        "tnlink.in",
+        "mdiskshortner.link",
+        "droplink.co",
+        "yoshare.net",
+        "sub2unlock.com",
+        "sub2unlock.net",
+        "boost.ink",
+        "mboost.me",
+        "shrinkme.io",
+        "shorte.st",
+        "clk.sh",
+        "cpmlink.net",
+        "cuty.io",
+        "adrinolinks.in",
+        "ay.gy",
+        "bc.vc",
+        "srt.am",
+        "adfoc.us",
+        "za.gl",
+        "shrinkearn.com",
+        "shrinkforearn.in",
+        "indianshortner.in",
+        "ez4short.com",
+        "cpagrip.com",
+        "cpalead.com",
+        "ogads.com",
+        "adworkmedia.com",
+        "mgcash.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 305,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://([^/]*\\.)*[^/]*(casino|satta|matka|rummy|teenpatti|poker)[^/]*/",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ]
+    }
+  },
+  {
+    "id": 306,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://([^/]*\\.)*[^/]*(1xbet|22bet|10cric|bet365|betway|dafabet|parimatch)[^/]*/",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ]
+    }
+  },
+  {
+    "id": 307,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://([^/]*\\.)*[^/]*(betwinner|melbet|megapari|mostbet|lotus365|skyexchange|yolo247|bhai9|dpboss)[^/]*/",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ]
+    }
+  },
+  {
+    "id": 308,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "bonuscaf.com",
+        "bonuscaf.net",
+        "h4.suncdn.org",
+        "ml.theapii.org",
+        "points.topapii.com",
+        "dns.pingora.fyi",
+        "ed.handsabdal.com",
+        "handsabdal.com",
+        "cvt-s2.agl002.online",
+        "agl002.online",
+        "wu.indiumaspalax.com",
+        "indiumaspalax.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 309,
+    "priority": 100,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://[^/]+\\.(cfd|cyou)(/|$)",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "stylesheet",
+        "image",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "websocket",
+        "media",
+        "other"
+      ]
+    }
+  }
+]
