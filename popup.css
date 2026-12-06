@@ -419,7 +419,22 @@ input:checked + .slider:before {
 
 /* --- Footer --- */
 .footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
   text-align: center;
   font-size: 9px;
   color: #94a3b8;
+}
+
+.footer-ecosystem {
+  font-size: 9px;
+  color: #64748b;
+  letter-spacing: 0.3px;
+}
+
+.footer-ecosystem strong {
+  color: #059669;
+  font-weight: 700;
 }

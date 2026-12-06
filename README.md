@@ -7,8 +7,9 @@
 **Next-Gen Manifest V3 AdBlocker with Network Interception, Zero-Blink Cosmetic Filtering, Anti-Adblock Defusers, Betting/Spam Redirect Shield, and YouTube Engine.**
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-10b981?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-1.2.3-3b82f6?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.0.0-3b82f6?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Browser-Chromium%20%7C%20Chrome%20%7C%20Edge%20%7C%20Brave-6366f1?style=for-the-badge)
+![Ecosystem](https://img.shields.io/badge/Part%20of-INFI--VERSE-0f172a?style=for-the-badge)
 
 </div>
 
@@ -16,7 +17,7 @@
 
 ## Overview
 
-**Infi-Shield AdBlocker Pro** is a multi-layered Chromium extension built on Manifest V3. Rather than relying solely on static URL blocking, it coordinates **network-level `declarativeNetRequest` rules**, **MAIN-world scriptlet surrogates**, **YouTube InnerTube payload sanitization**, and **zero-blink CSS/DOM filtering** to remove ads, trackers, pop-unders, and anti-adblock walls without breaking page layouts or video playback.
+**Infi-Shield AdBlocker Pro** (part of **INFI-VERSE**) is a multi-layered Chromium extension built on Manifest V3. Rather than relying solely on static URL blocking, it coordinates **network-level `declarativeNetRequest` rules**, **MAIN-world scriptlet surrogates**, **YouTube InnerTube payload sanitization**, and **zero-blink CSS/DOM filtering** to remove ads, trackers, pop-unders, and anti-adblock walls without breaking page layouts or video playback.
 
 ---
 
