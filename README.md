@@ -100,12 +100,8 @@ INFI-ADBLOCKER/
 ├── popup.css                   # Dark-theme popup styling
 ├── popup.js                    # Popup controller (master switch, whitelist, zapper, telemetry)
 ├── icons/                      # Extension icons (16x16, 48x48, 128x128)
-├── package.json                # Node dev/test dependencies (playwright, jsdom, ws)
-├── test-ad-detection.js        # JSDOM unit tests for YouTube Shorts sponsored-reel detection
-├── test-playwright.js          # Playwright interactive YouTube Shorts verification script
-├── test-extension-loaded.mjs   # Headless Playwright check for runtime injection & Shorts DOM
-├── test-ext-context.mjs        # Playwright service-worker & manifest verification check
-└── test-websocket-cdp.mjs      # Chrome DevTools Protocol (port 9222) YouTube Shorts inspector
+├── LICENSE                     # MIT License
+└── README.md                   # Documentation
 ```
 
 ---
@@ -123,27 +119,6 @@ INFI-ADBLOCKER/
 
 ---
 
-## Development & Testing
+## License
 
-Install the Node dependencies listed in [package.json](package.json):
-
-```bash
-npm install
-```
-
-Run the included verification scripts directly with Node:
-
-```bash
-# Unit test sponsored Shorts ad-detection logic in JSDOM
-node test-ad-detection.js
-
-# Verify extension loading & service worker context via Playwright
-node test-ext-context.mjs
-node test-extension-loaded.mjs
-
-# Headed Playwright test on YouTube Shorts
-node test-playwright.js
-```
-
-> [!NOTE]
-> `test-websocket-cdp.mjs` connects to an already-running browser instance exposing Chrome DevTools Protocol on `127.0.0.1:9222` with a YouTube Shorts tab open.
+This project is licensed under the [MIT License](LICENSE).
